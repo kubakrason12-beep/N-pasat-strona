@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Settings>
+    <version value="27" />
+    <configSource>SMC_AUTO</configSource>
+    <graphics>
+        <Tessellation value="0" />
+        <LodScale value="0.000000" />
+        <PedLodBias value="0.200000" />
+        <VehicleLodBias value="0.000000" />
+        <ShadowQuality value="1" />
+        <ReflectionQuality value="0" />
+        <ReflectionMSAA value="0" />
+        <SSAO value="0" />
+        <AnisotropicFiltering value="0" />
+        <MSAA value="0" />
+        <MSAAFragments value="0" />
+        <MSAAQuality value="0" />
+        <SamplingMode value="0" />
+        <TextureQuality value="2" />
+        <ParticleQuality value="0" />
+        <WaterQuality value="0" />
+        <GrassQuality value="0" />
+        <ShaderQuality value="0" />
+        <Shadow_SoftShadows value="0" />
+        <UltraShadows_Enabled value="false" />
+        <Shadow_ParticleShadows value="true" />
+        <Shadow_Distance value="1.000000" />
+        <Shadow_LongShadows value="false" />
+        <Shadow_SplitZStart value="0.930000" />
+        <Shadow_SplitZEnd value="0.890000" />
+        <Shadow_aircraftExpWeight value="0.990000" />
+        <Shadow_DisableScreenSizeCheck value="false" />
+        <Reflection_MipBlur value="true" />
+        <FXAA_Enabled value="false" />
+        <TXAA_Enabled value="false" />
+        <Lighting_FogVolumes value="true" />
+        <Shader_SSA value="false" />
+        <DX_Version value="2" />
+        <CityDensity value="0.000000" />
+        <PedVarietyMultiplier value="0.000000" />
+        <VehicleVarietyMultiplier value="0.000000" />
+        <PostFX value="0" />
+        <DoF value="false" />
+        <HdStreamingInFlight value="false" />
+        <MaxLodScale value="0.000000" />
+        <MotionBlurStrength value="0.000000" />
+    </graphics>
+    <system>
+        <numBytesPerReplayBlock value="9000000" />
+        <numReplayBlocks value="30" />
+        <maxSizeOfStreamingReplay value="1024" />
+        <maxFileStoreSize value="65536" />
+    </system>
+    <audio>
+        <Audio3d value="false" />
+    </audio>
+    <video>
+        <AdapterIndex value="0" />
+        <OutputIndex value="0" />
+        <ScreenWidth value="1920" />
+        <ScreenHeight value="1080" />
+        <RefreshRate value="75" />
+        <Windowed value="0" />
+        <VSync value="1" />
+        <Stereo value="0" />
+        <Convergence value="0.100000" />
+        <Separation value="1.000000" />
+        <PauseOnFocusLoss value="1" />
+        <AspectRatio value="4" />
+    </video>
+    <VideoCardDescription>NVIDIA GeForce GTX 960</VideoCardDescription>
+</Settings>
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Volkswagen Passat — Historia i szczegóły</title>
+  <meta name="description" content="Szczegółowa, historyczna strona poświęcona Volkswagenowi Passat: generacje, dane techniczne, warianty, silniki, bezpieczeństwo i ciekawostki." />
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="https://picsum.photos/32/32" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a class="brand" href="#">VW Passat — Historia</a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu">☰</button>
+      <nav id="navMenu" class="main-nav" role="navigation" aria-label="Główne menu">
+        <ul>
+          <li><a href="#overview">Przegląd</a></li>
+          <li><a href="#timeline">Generacje</a></li>
+          <li><a href="#specs">Dane techniczne</a></li>
+          <li><a href="#variants">Wariants</a></li>
+          <li><a href="#engines">Silniki</a></li>
+          <li><a href="#safety">Bezpieczeństwo</a></li>
+          <li><a href="#gallery">Galeria</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="overview" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Volkswagen Passat — historia, generacje i szczegóły</h1>
+          <p class="lead">Passat to jeden z filarów oferty Volkswagena od końca lat 70. — od modeli B1 aż po współczesne generacje. Na tej stronie znajdziesz przegląd generacji, istotne dane techniczne, popularne silniki, warianty nadwozia, informacje o bezpieczeństwie i praktyczne porady.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#timeline">Zobacz generacje</a>
+            <a class="btn outline" href="#specs">Dane techniczne</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="https://picsum.photos/700/440?random=101" alt="Volkswagen Passat - przykład" />
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE / GENERACJE -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <h2>Generacje Passata — szczegółowy przegląd</h2>
+        <p class="section-lead">Poniżej timeline generacji (krótkie, historyczne opisy + cechy charakterystyczne dla każdej generacji).</p>
+
+        <ol class="timeline-list">
+          <li>
+            <h3>B1 (1973–1981) — początek</h3>
+            <p>Wprowadzony jako model zastępujący wcześniejsze modele DKW/Auto Union. Charakter: kompaktowy sedan/hatchback, napęd na przednie koła w wielu wersjach. Główne cechy: proste, trwałe konstrukcje i ekonomiczne silniki benzynowe i diesla.</p>
+            <ul>
+              <li>Rok premiery: 1973</li>
+              <li>Typy nadwozia: sedan, kombi (Variant)</li>
+              <li>Silniki: 1.3–1.6 benzyna; proste diesle</li>
+            </ul>
+          </li>
+
+          <li>
+            <h3>B2 (1981–1988) — modernizacja</h3>
+            <p>Nowocześniejsza stylizacja, lepsze właściwości jezdne. Pojawiły się bardziej wydajne silniki oraz bogatsze wyposażenie.</p>
+            <ul>
+              <li>Silniki: w tym 1.8 benzyna, rozwój diesli</li>
+              <li>Popularne wersje: Variant — kombi nadal kluczowe</li>
+            </ul>
+          </li>
+
+          <li>
+            <h3>B3 / B4 (1988–1996) — przełom techniczny</h3>
+            <p>B3 (1988) i B4 (modyfikacja 1993) to większy nacisk na aerodynamikę i bezpieczeństwo. Pojawiły się także wersje z napędem 4Motion.</p>
+            <ul>
+              <li>Nowe jednostki: bardziej ekonomiczne diesle i turbodoładowane benzyny</li>
+              <li>Wzrost znanych opcji: ABS, poduszki powietrzne</li>
+            </ul>
+          </li>
+
+          <li>
+            <h3>B5 / B5.5 (1996–2005) — luksus i nowoczesność</h3>
+            <p>B5 wniósł więcej komfortu i technologii — platforma znacznie poprawiła komfort jazdy, a B5.5 to restyling z lepszymi silnikami i wykończeniem.</p>
+            <ul>
+              <li>Wyposażenie: automatyczne skrzynie, komfortowe wnętrza</li>
+              <li>Silniki: V6, turbodiesle TDI o większej mocy</li>
+            </ul>
+          </li>
+
+          <li>
+            <h3>B6 / B7 (2005–2014) — ujednolicenie stylu</h3>
+            <p>Design stał się bardziej stonowany i elegancki, lepsze systemy multimedialne i bezpieczeństwa.</p>
+            <ul>
+              <li>Zaawansowane systemy wspomagania kierowcy</li>
+              <li>Popularność wersji kombi i sedan</li>
+            </ul>
+          </li>
+
+          <li>
+            <h3>B8 (2014–2023) — elektryfikacja i platforma MQB</h3>
+            <p>B8 wprowadził nowoczesną platformę MQB; lepsze osiągi, hybrydy typu e-TSI oraz hybrydy plug-in (GTE/Variant GTE).</p>
+            <ul>
+              <li>Platforma: MQB (modułowa)</li>
+              <li>Napędy: benzyna, diesel, mild-hybrid, plug-in hybrid</li>
+            </ul>
+          </li>
+
+          <li>
+            <h3>Najnowsze generacje / warianty (po 2020) — kierunek elektryczny</h3>
+            <p>Rosnący nacisk na elektryfikację, zaawansowane asystenty jazdy i łączność. Passat ewoluuje w stronę hybryd i zintegrowanych systemów cyfrowych.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SPECYFIKACJE -->
+    <section id="specs" class="section specs">
+      <div class="container">
+        <h2>Dane techniczne — przykładowe specyfikacje (wybrane modele)</h2>
+        <p class="section-lead">Poniżej zestawienie wybranych, reprezentatywnych specyfikacji różnych generacji. Dla konkretnego rocznika/wersji sprawdź dokumentację producenta.</p>
+
+        <div class="specs-grid">
+          <table class="specs-table" summary="Tabela porównawcza specyfikacji">
+            <thead>
+              <tr>
+                <th>Generacja</th>
+                <th>Rok</th>
+                <th>Silniki (przykładowe)</th>
+                <th>Moc (KM)</th>
+                <th>Typ nadwozia</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B1</td><td>1973–1981</td><td>1.3, 1.6 benz.</td><td>55–75</td><td>sedan, Variant</td>
+              </tr>
+              <tr>
+                <td>B3/B4</td><td>1988–1996</td><td>1.8, 2.0 benz.; 1.9 diesel</td><td>75–150</td><td>sedan, kombi</td>
+              </tr>
+              <tr>
+                <td>B5/B5.5</td><td>1996–2005</td><td>1.8T, 2.8 V6, 1.9 TDI</td><td>125–220</td><td>sedan, kombi</td>
+              </tr>
+              <tr>
+                <td>B8</td><td>2014–2023</td><td>1.4 TSI, 2.0 TDI, GTE (plug-in)</td><td>150–280</td><td>sedan, Variant</td>
+              </tr>
+              <tr>
+                <td>Nowoczesne</td><td>2020+</td><td>mild-hybrid, PHEV</td><td>150–300+</td><td>sedan, kombi</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="specs-notes">
+            <h3>Uwaga</h3>
+            <p>Dane powyżej są reprezentatywne — w ramach każdej generacji istniały różne wersje silnikowe i poziomy wyposażenia. Przy zakupie konkretnego egzemplarza sprawdź VIN i dokumentację serwisową.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VARIANTS -->
+    <section id="variants" class="section">
+      <div class="container">
+        <h2>Warianty i wersje specjalne</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h4>Variant (kombi)</h4>
+            <p>Jedna z najpopularniejszych odmian Passata — pojemne, praktyczne kombi używane przez rodziny i floty.</p>
+          </article>
+          <article class="card">
+            <h4>Passat CC / CC (Comfort Coupé)</h4>
+            <p>Wariant o sportowym, coupé-podobnym nadwoziu — wyróżniał się niższą linią dachu i eleganckim wykończeniem.</p>
+          </article>
+          <article class="card">
+            <h4>GTE / eHybrid</h4>
+            <p>Wersje plug-in hybrid oferujące tryb elektryczny i benzynowy — dobry kompromis dla ekologicznej jazdy i zasięgu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENGINES -->
+    <section id="engines" class="section">
+      <div class="container">
+        <h2>Znane jednostki i wskazówki</h2>
+        <p class="section-lead">Lista przykładowych, rozpoznawalnych jednostek oraz krótkie wskazówki serwisowe.</p>
+
+        <ul class="engine-list">
+          <li><strong>1.9 TDI</strong> — popularny, trwały turbodiesel. Zaletą jest długowieczność przy odpowiedniej konserwacji, wadą — podatność na problemy z filtrem DPF w jeździe miejskiej.</li>
+          <li><strong>2.0 TDI</strong> — bardziej nowoczesne wersje, często z systemami common-rail; lepsza kultura pracy i osiągi.</li>
+          <li><strong>1.8T / 2.0 TSI</strong> — jednostki benzynowe z turbodoładowaniem; dobre osiągi, wymagają regularnej obsługi układu doładowania i rozrządu (jeśli pasek).</li>
+          <li><strong>Hybrydy (GTE)</strong> — wymagają opieki nad układem wysokiego napięcia i baterią; dobra eksploatacja w mieście z krótkimi trasami wymaga ładowania.</li>
+        </ul>
+
+        <h3>Porady serwisowe</h3>
+        <ol>
+          <li>Sprawdzaj historię serwisową i faktury — kluczowe dla diesli TDI.</li>
+          <li>Zwracaj uwagę na stany oleju i ewentualne wycieki — szczególnie przy starszych egzemplarzach.</li>
+          <li>Jeżeli auto ma DPF, upewnij się, że było używane na trasach pozwalających na regenerację filtra.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SAFETY -->
+    <section id="safety" class="section">
+      <div class="container">
+        <h2>Bezpieczeństwo i nagrody</h2>
+        <p>Passat w kolejnych generacjach zdobywał wysokie oceny w testach zderzeniowych (Euro NCAP i lokalne testy). W nowszych wersjach standardem stały się systemy takie jak:</p>
+        <ul>
+          <li>ABS, ESP</li>
+          <li>airbagi (przednie, boczne, kurtynowe)</li>
+          <li>systemy wspomagania hamowania i utrzymania pasa ruchu</li>
+          <li>adaptacyjne tempomaty i systemy awaryjnego hamowania</li>
+        </ul>
+        <p>Przy zakupie warto sprawdzić, które systemy znajdują się na wyposażeniu danego egzemplarza.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <h2>Galeria — przykładowe zdjęcia</h2>
+        <p class="section-lead">Zdjęcia są poglądowe (placeholder). Podmień na własne w folderze <code>assets/</code> jeśli chcesz.</p>
+        <div id="galleryGrid" class="gallery-grid" aria-live="polite"></div>
+        <div class="gallery-controls">
+          <button id="loadMore" class="btn">Załaduj więcej</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / FOOTER -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Kontakt / Udostępnianie</h2>
+        <p>Jeśli chcesz opublikować tę stronę, możesz wrzucić pliki na GitHub Pages, Netlify lub Vercel. Masz pytania dotyczące konkretnego rocznika Passata? Napisz poniżej (symulacja formularza).</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>Imię<input type="text" id="name" name="name" required minlength="2" /></label>
+          <label>Email<input type="email" id="email" name="email" required /></label>
+          <label class="full">Wiadomość<textarea id="message" name="message" rows="5" required></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Wyślij</button>
+            <div id="formStatus" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; <span id="year"></span> Strona o Volkswagenie Passacie</p>
+      <nav><a href="#timeline">Generacje</a> <a href="#specs">Specyfikacje</a></nav>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+2025-10-22 20:36:08
